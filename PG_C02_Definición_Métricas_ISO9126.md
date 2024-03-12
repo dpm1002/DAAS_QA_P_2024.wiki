@@ -55,15 +55,15 @@
 | Fuente de medición   | Sistema de control de versiones.                         |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Capacidad de Adaptación						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Qué tan fácil es adaptar el software a diferentes entornos?                         |
+| Método de aplicación | Pruebas en múltiples entornos.                         |
+| Medición fórmula     | X = N_entornos_adaptados/N_entornos_totales                         |
+| Interpretación       | 0 <= X <= 1, cuanto mayor sea X, mejor.                         |
+| Tipo escala          | Ratio.                         |
+| Tipo medida          | N_entornos_adaptados, N_entornos_totales = Count                         |
+| Fuente de medición   | Informe de pruebas de adaptabilidad.                         |
 
 | Nombre medida 7     | 						  |
 |----------------------|--------------------------|
