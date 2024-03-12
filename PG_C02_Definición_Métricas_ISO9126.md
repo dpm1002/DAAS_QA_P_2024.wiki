@@ -33,15 +33,15 @@
 | Fuente de medición   | Informe de pruebas de precisión.                         |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Frecuencia de Fallas						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Con qué frecuencia falla el sistema?                         |
+| Método de aplicación | Prueba de estabilidad.                         |
+| Medición fórmula     | X = N_fallas/T_operación                         |
+| Interpretación       | 0 <= X, cuanto menor sea X, mejor.                         |
+| Tipo escala          | Intervalo.                         |
+| Tipo medida          | N_fallas= Count T_operación=Time                         |
+| Fuente de medición   | Registro de fallas del sistema.                         |
 
 
 | Nombre medida 5      | 						  |
