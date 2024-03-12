@@ -22,15 +22,15 @@
 | Fuente de medición   | Informe de pruebas de precisión.                         |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Facilidad de Comprensión						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Los cálculos del sistema proporcionan los resultados correctos?                         |
+| Método de aplicación | Prueba de precisión de cálculo.                         |
+| Medición fórmula     | X = N_errores/N_pruebas                         |
+| Interpretación       | 0 <= X, cuanto menor sea X, mejor.                         |
+| Tipo escala          | Intervalo.                         |
+| Tipo medida          | N_errores, N_pruebas = Count.                         |
+| Fuente de medición   | Informe de pruebas de precisión.                         |
 
 
 | Nombre medida 4      | 						  |
