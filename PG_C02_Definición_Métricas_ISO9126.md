@@ -44,15 +44,15 @@
 | Fuente de medición   | Registro de fallas del sistema.                         |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Esfuerzo de Modificación						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuánto esfuerzo se requiere para modificar el sistema?                         |
+| Método de aplicación | Análisis de código y seguimiento de cambios.                         |
+| Medición fórmula     | X = T_modificación/N_cambios                         |
+| Interpretación       | 0 <= X, cuanto menor sea X, mejor.                         |
+| Tipo escala          | Ratio.                         |
+| Tipo medida          | T_modificación = Time N_cambios=Count                         |
+| Fuente de medición   | Sistema de control de versiones.                         |
 
 
 | Nombre medida 6      | 						  |
