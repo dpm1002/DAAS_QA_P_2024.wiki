@@ -65,12 +65,12 @@
 | Tipo medida          | N_entornos_adaptados, N_entornos_totales = Count                         |
 | Fuente de medición   | Informe de pruebas de adaptabilidad.                         |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | Nivel de Confidencialidad 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cuánto protege el sistema la información sensible?                          |
+| Método de aplicación | Pruebas de seguridad y auditorías.                          |
+| Medición fórmula     | X = N_incidentes_confidenciales/N_pruebas_seguridad                          |
+| Interpretación       | 0 <= X, cuanto menor sea X, mejor.                          |
+| Tipo escala          | Intervalo.                          |
+| Tipo medida          | N_incidentes_confidenciales, N_pruebas_seguridad = Count.                          |
+| Fuente de medición   | Informes de auditoría de seguridad.                         |
