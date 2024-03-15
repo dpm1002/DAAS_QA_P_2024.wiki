@@ -44,36 +44,36 @@
 | Fuente de medición   | Herramienta.                         |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | Número de características					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Cúantas caracteristicas ISO 25000 tiene?                         |
+| Método de aplicación | Numero de caracteristicas ISO 25000 tiene.                         |
+| Medición fórmula     | X = NumCar (Número de caracteristicas)                         |
+| Interpretación       | 0 <= X; 8 <= X                         |
+| Tipo escala          | Absoluto.                         |
+| Tipo medida          | NumCar = Count.                         |
+| Fuente de medición   | Manual de la herramienta.                         |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Configuración de reglas/issue/heurísticas de calidad.						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Se configuran las reglas/issues/heuristicas de calidad?                         |
+| Método de aplicación | Saber si se configuran estas reglas.                         |
+| Medición fórmula     | X = RIH (True/False)                         |
+| Interpretación       | True si se configura y False si no se configura.                         |
+| Tipo escala          | Nominal.                         |
+| Tipo medida          | RIH = Boolean.                         |
+| Fuente de medición   | Herramienta.                         |
 
-| Nombre medida 7      |  						  |
+| Nombre medida 7      | Exportación de resultados 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Se puede exportar en estos formatos?                         |
+| Método de aplicación | Medir en cuantos formatos se puede exportar.                         |
+| Medición fórmula     | X = F(Numero de formatos)                         |
+| Interpretación       | 0 <= X; X <= 3                         |
+| Tipo escala          | Nominal.                         |
+| Tipo medida          | F = Count.                         |
+| Fuente de medición   | Herramienta.                         |
 
 | Nombre medida 8      | 						  |
 |----------------------|--------------------------|
