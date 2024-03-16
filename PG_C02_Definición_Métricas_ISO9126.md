@@ -75,22 +75,22 @@
 | Tipo medida          | F = Count.                         |
 | Fuente de medición   | Herramienta.                         |
 
-| Nombre medida 8      | 						  |
+| Nombre medida 8      | Número de indicadores gráficos con los que trabaja						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  ¿Cuántos indicadores gráficos tenemos disponibles con esta herramienta?                        |
+| Método de aplicación |  Averiguar cuantos indicadores gráficos tenemos disponibles.                         |
+| Medición fórmula     |  X = N_Indicadores_Gráficos.                        |
+| Interpretación       |  0 <= X, cuanto mayor sea X, mejor.                        |
+| Tipo escala          |  Absoluto.                        |
+| Tipo medida          |  N_Indicadores_Gráficos = Count.                        |
+| Fuente de medición   |  Herramienta.                         |
 
-| Nombre medida 9      | 						  |
+| Nombre medida 9      | ¿Qué tipo de licencia tiene la aplicación?						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  ¿La aplicación permitirá tener licencias gratuitas o será necesario adquirirla?                         |
+| Método de aplicación |   Averiguar que tipo de licencia tiene la aplicación.                       |
+| Medición fórmula     |   X = Aplicación_Gratis.                        |
+| Interpretación       |   True o false dependiendo si fuese gratuita o de pago .                        |
+| Tipo escala          |   Nominal.                        |
+| Tipo medida          |   Aplicación_Gratis = Boolean.                       |
+| Fuente de medición   |   Manual de la herramienta.                       |
