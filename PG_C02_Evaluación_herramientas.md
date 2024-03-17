@@ -8,7 +8,7 @@
 | Configuración de reglas/issue/heurísticas de calidad.	         | [True](https://docs.codacy.com/repositories-configure/codacy-configuration-file/)       | [True](https://hub.codebeat.co/docs/metrics-customization)	     | True		        | [True](https://sonarcloud.io/issues?resolved=false)	        | 
 | Exportación de resultados	         | 0        | 0	     | 0		        | [3](https://www.bitegarden.com/how-dowload-pdf-report-sonarcloud)	        |
 | Número de indicadores gráficos con los que trabaja	         | [4](https://app.codacy.com/gh/muf1002/poolobject/dashboard)       | 1	     | [3](https://codeclimate.com/github/dpm1002/poolobject/trends/technical_debt)		        | [6](https://sonarcloud.io/project/overview?id=dpm1002_poolobject)	        | 
-| ¿Qué tipo de licencia tiene la aplicación?	         | [True](https://docs.codacy.com/codacy-api/using-the-codacy-api/)       | [True]https://hub.codebeat.co/docs/free-vs-paid-account	     | [True](https://docs.codeclimate.com/docs/open-source-free)		        | [True](https://www.sonarsource.com/plans-and-pricing/data-center/)	        |  
+| ¿Qué tipo de licencia tiene la aplicación?	         | [True](https://docs.codacy.com/codacy-api/using-the-codacy-api/)       | [True](https://hub.codebeat.co/docs/free-vs-paid-account)	     | [True](https://docs.codeclimate.com/docs/open-source-free)		        | [True](https://www.sonarsource.com/plans-and-pricing/data-center/)	        |  
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
 
