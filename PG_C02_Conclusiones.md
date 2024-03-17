@@ -13,6 +13,9 @@ Recomendaría esta herramienta para alguien ya acostrumbrado a estas herramienta
 
 ## Conclusiones Codacy
 
+Esta herramienta nos proporciona la capacidad de comprobar si nuestro codigo mantiene unos estandares, es decir no genera un gran numero de "issues, complejidad y duplicidad" respecto al codigo total.
+Por otra parte nos muestra la capacidad de ver el coverage que tiene el codigo. Tambien podemos gestionar las dificultades que se nos crean a medida que realizamos commits ya que la propia herramienta te muestra los errores que disminuyes calidad al propio codigo.
+Dicho esto es una herramienta sencilla de utilizar con una gran versatilidad teniendo como unica complejidad implementar el coverage del codigo, del cual no esta actualizada la documentacion con los ultimos cambios que ha tenido.
 
 
 ## Conclusiones Code Climate
