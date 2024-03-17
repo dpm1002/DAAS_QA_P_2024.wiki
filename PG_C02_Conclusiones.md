@@ -6,13 +6,8 @@ A pesar de ello como he comentado, es la herramienta que ofrece mayor contenido 
 Recomendaría esta herramienta para alguien ya acostrumbrado a estas herramientas pero para un programador novato eligiría otra herramienta para la cobertura del código que es nuestro caso.
 
 
-
 ## Conclusiones Codebeat
 
-Esta herramienta se basa en el análisis estático de código que ayuda a los equipos de desarrollo a mejorar la calidad de su código y a mantenerlo limpio y eficiente.
-Además, entre sus funcionalidades mas útiles se encuentran, ofrecer métricas claras y ayudar a la detección automática de problemas en el código, integrándose sin problemas en flujos de trabajo de integración continua. 
-Facilita revisiones eficientes del código, fomentando buenas prácticas de desarrollo y reduciendo costos al prevenir errores costosos.
-Por todo esto es realmente útil, si fuese bien utilizado por el equipo de desarrollo.
 
 ## Conclusiones Codacy
 
@@ -23,6 +18,10 @@ Dicho esto es una herramienta sencilla de utilizar con una gran versatilidad ten
 
 ## Conclusiones Code Climate
 
+Esta herramienta se basa en el análisis estático de código que ayuda a los equipos de desarrollo a mejorar la calidad de su código y a mantenerlo limpio y eficiente.
+Además, entre sus funcionalidades mas útiles se encuentran, ofrecer métricas claras y ayudar a la detección automática de problemas en el código, integrándose sin problemas en flujos de trabajo de integración continua. 
+Facilita revisiones eficientes del código, fomentando buenas prácticas de desarrollo y reduciendo costos al prevenir errores costosos.
+Por todo esto es realmente útil, si fuese bien utilizado por el equipo de desarrollo.
 
 
 ## Conclusión de general 
