@@ -9,7 +9,10 @@ Recomendaría esta herramienta para alguien ya acostrumbrado a estas herramienta
 
 ## Conclusiones Codebeat
 
-
+Esta herramienta se basa en el análisis estático de código que ayuda a los equipos de desarrollo a mejorar la calidad de su código y a mantenerlo limpio y eficiente.
+Además, entre sus funcionalidades mas útiles se encuentran, ofrecer métricas claras y ayudar a la detección automática de problemas en el código, integrándose sin problemas en flujos de trabajo de integración continua. 
+Facilita revisiones eficientes del código, fomentando buenas prácticas de desarrollo y reduciendo costos al prevenir errores costosos.
+Por todo esto es realmente útil, si fuese bien utilizado por el equipo de desarrollo.
 
 ## Conclusiones Codacy
 
