@@ -26,7 +26,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Long Method           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473] https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java         | PMD CheckCode                        | Podemos ver que en el sourcemeter su valor es de 7 en CLOC.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
