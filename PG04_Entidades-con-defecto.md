@@ -99,7 +99,8 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+| Feature Envy           | clase          | Board.java            | [1-201](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Board.java)        | PMD, CheckCode                        | En todo el codigo de esta clase se estan usando reiteradamente las funciones de otras clases.                   |
+
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
