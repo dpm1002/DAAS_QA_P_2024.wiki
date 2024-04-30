@@ -29,7 +29,7 @@ C6: Otras consultas aplicadas para la detección.
 | Long Method           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD CheckCode                        | Podemos ver que en el sourcemeter su valor es de 7 en CLOC.                   |
 | Comments           | clase          | Move.java, execute()            | [394](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | PMD, CheckCode                        | Se puede ver el comentario explicando de más.                   |
 | Long Class           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Consideramos una clase superior a 300 lineas una clase de excesiva longitud.                   |
-|            |           |             |          |                         |                    |
+| Long Parameter List           | clase          | BitBoardV2.java            | [44](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoardV2.java)         |   PMD, CheckCode                      |  Esta variable tiene demasiadas variables pasadas por parametro.                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -77,7 +77,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Primitive Obsession           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Podemos ver que esta clase esta creada para un tipo determinado, y este tipo se usara en otras variables como por ejemplo en [79](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)                  |
 | Data Clump           | clase          | AlphaBetaWithMoveOrdering.java, execute()            | [94-95](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)        | PMD, CheckCode                        | Podemos ver que los datos de ambas lineas son los mismos pero para calcular diferentes cosas.                   |
-|            |           |             |          |                         |                    |
+|           |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
