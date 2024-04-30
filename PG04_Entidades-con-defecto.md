@@ -38,7 +38,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Speculative Generality           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD, CheckCode                        | Podemos ver que este metodo tiene una flexibilidad innecesaria, uso de LEFT_DIAGONAL_1,_2, etc.                   |
-|            |           |             |          |                         |                    |
+| Dead Code           | clase          | AlphaBetaWithMoveOrdering.java             | [116-117](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)         | PMD, CheckCode                        | Estas lineas de codigo no se utilizan.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -51,7 +51,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Alternative Classes           | clase          | BitBoard.java           | [11-16](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD, CheckCode                        | Podemos ver que esta clase inicializa las variables siempre de la misma forma y con la misma funcionalidad.                   |
-|            |           |             |          |                         |                    |
+| Duplicated Code           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD, CheckCode                        | Podemos ver que este metodo usa siempre el mismo set para lo mismo pero con diferentes variables.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -78,7 +78,7 @@ C6: Otras consultas aplicadas para la detección.
 | Primitive Obsession           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Podemos ver que esta clase esta creada para un tipo determinado, y este tipo se usara en otras variables como por ejemplo en [79](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)                  |
 | Data Clump           | clase          | AlphaBetaWithMoveOrdering.java, execute()            | [94-95](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)        | PMD, CheckCode                        | Podemos ver que los datos de ambas lineas son los mismos pero para calcular diferentes cosas.                   |
 | Temporary Field           | clase          | AlphaBetaWithMoveOrdering.java, execute()            |  [79](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)        | PMD, CheckCode                        |  En esta linea podemos ver que esta variable es utilizada unicamente para actualizar la instancia y solo sera en determinadas ocasiones y solo esta parte de la instancia.                  |
-|            |           |             |          |                         |                    |
+| Data Class           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD, CheckCode                        | Podemos ver que este metodo siempre usa el metodo set().                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
