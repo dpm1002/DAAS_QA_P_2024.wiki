@@ -28,7 +28,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Long Method           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD CheckCode                        | Podemos ver que en el sourcemeter su valor es de 7 en CLOC.                   |
 | Comments           | clase          | Move.java, execute()            | [394](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | PMD, CheckCode                        | Se puede ver el comentario explicando de más.                   |
-|            |           |             |          |                         |                    |
+| Long Class           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Consideramos una clase superior a 300 lineas una clase de excesiva longitud                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
